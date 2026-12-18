@@ -1,5 +1,5 @@
 0.3.1
-- More tweaks?
+- Updated Chinese lang (ZY)
 
 0.3.0
 - JEI arrow tooltips now show whether Speed gene and production modifiers affect each effect
